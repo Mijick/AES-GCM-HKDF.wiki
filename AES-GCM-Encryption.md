@@ -31,7 +31,7 @@ add | Data | **Optional**. Additional Authenticated Data (AAD). Can be randomly 
 ```swift 
 let aesConfig = M_AES_GSM_Configuration(
     message: Data("Hello, World!".utf8),
-    iv: Data.randomIV(),
+    iv: .randomIV(),
 )
 ```
 
@@ -39,8 +39,8 @@ let aesConfig = M_AES_GSM_Configuration(
 ```swift 
 let aesConfig = M_AES_GSM_Configuration(
     message: Data("Hello, World!".utf8),
-    iv: Data.randomIV(),
-    add: Data.randomAAD()
+    iv: .randomIV(),
+    add: .randomAAD()
 )
 ```
 

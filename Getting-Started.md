@@ -1,4 +1,4 @@
-## 📦 Installation
+## 📦 Installation & Setup
 
 **AES-GCM-HKDF** is available via Swift Package Manager (SPM).<br>
 

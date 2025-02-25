@@ -10,7 +10,7 @@ Key Agreement (ECDH) is used to securely generate a shared secret between two pa
 * P521
 * Curve25519
 
-## 🚀 How to Generate a Shared Secret
+## 🚀 Generate a Shared Secret
 
 ```swift 
 let privateKey = P256.KeyAgreement.PrivateKey()

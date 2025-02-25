@@ -16,7 +16,7 @@ Key Agreement (ECDH) is used to securely generate a shared secret between two pa
 let privateKey = P256.KeyAgreement.PrivateKey()
 let publicKey = privateKey.publicKey
 
-let sharedSecret = try getSharedSecret(privateKey: privateKey, publicKey: publicKey)
+let sharedSecret = try M_AES_GCM_HKDF.getSharedSecret(privateKey: privateKey, publicKey: publicKey)
 ```
 
 Also it can work with the `SecKey` that has under known Curves
@@ -24,5 +24,5 @@ Also it can work with the `SecKey` that has under known Curves
 ```swift 
 let privateKey: SecKey
 let publicKey: SecKey
-let sharedSecret = try getSharedSecret(privateKey: privateKey, publicKey: publicKey)
+let sharedSecret = try M_AES_GCM_HKDF.getSharedSecret(privateKey: privateKey, publicKey: publicKey)
 ```

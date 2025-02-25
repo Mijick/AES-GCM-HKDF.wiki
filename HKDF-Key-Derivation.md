@@ -23,7 +23,7 @@ Use `M_HKDF_Configuration` model to set-up them.
 
 <br>**Usage**
 
-- Empty Salt and info
+- Empty `Salt` and `Info`
 ```swift 
 let hkdfConfig = M_HKDF_Configuration(hashVariant: .sha256, length: 32)
 ```

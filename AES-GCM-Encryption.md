@@ -108,7 +108,7 @@ let encryptionResult = try M_AES_GCM_HKDF.encrypt(secret: derivedKey, configurat
 ```
 
 ## 4️⃣ Get result
-### AES-GSM result
+### - AES-GSM result
 `M_AES_Encryption_Result` is a structured output returned by the AES-GCM encryption process.<br>
 It contains all the essential components required for secure decryption and message authentication.
 
@@ -121,5 +121,15 @@ cipertext | Data | The encrypted message.
 tag | Data | The authentication tag that ensures the `ciphertext` has not been tampered with. Must be reused for decryption.
 
 
-### AES-GSM+HKDF Result
+### - AES-GSM+HKDF Result
+`M_AES_GCM_HKDF_Result` is a structured output that stores both the data for HKDF derivation and the AES-GCM encryption results.
+
+**Properties**
+
+Property | Type | Description
+-- | -- | --
+derivationResult | M_HKDF_Result | Read more [here](https://github.com/Mijick/AES-GCM-HKDF/wiki/AES-GCM-Encryption/_edit#aes-gsm-result)
+encryptionResult | M_AES_Encryption_Result | Read more [here](https://github.com/Mijick/AES-GCM-HKDF/wiki/HKDF-Key-Derivation#4%EF%B8%8F%E2%83%A3-get-result)
+
+
 

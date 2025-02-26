@@ -99,7 +99,7 @@ let decryptedMessage = try M_AES_GCM_HKDF.decrypt(key: key,
                                                   aesConfig: aesConfig)
 ```
 
-## 4️⃣ AES-GCM decryption using secret
+## 4️⃣ AES-GCM using secret
 This method decrypts data when you already have a symmetric key.
 
 ```swift 

@@ -8,3 +8,4 @@
 - [Discord](https://link.mijick.com/discord) ↗
 - [Medium](https://link.mijick.com/medium) ↗
 - [Linkedin](https://link.mijick.com/linkedin) ↗
+<br><br>

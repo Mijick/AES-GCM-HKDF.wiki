@@ -17,3 +17,14 @@ https://github.com/Mijick/AES-GCM-HKDF.git
 ```swift
 import Mijick_AES_GCM_HKDF
 ```
+
+## 📲 Supported Platforms
+
+Platform | Minimum Version
+-- | --
+🏗 iOS | 13.0+
+💻 macOS | 12.0+
+📺 tvOS | 15.0+
+⌚ watchOS | 7.0+
+🥽 visionOS | 1.0+
+

@@ -11,6 +11,7 @@
 - [License](https://github.com/Mijick/AES-GCM-HKDF/blob/main/LICENSE) ↗
 
 ### More Resources
+- [Try our macOS App](https://link.mijick.com/app) ↗
 - [Become a Sponsor](https://link.mijick.com/buymeacoffee) ↗
 - [Discord](https://link.mijick.com/discord) ↗
 - [Medium](https://link.mijick.com/medium) ↗

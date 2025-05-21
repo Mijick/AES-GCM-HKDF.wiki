@@ -128,7 +128,7 @@ tag | Data | The authentication tag that ensures the `ciphertext` has not been t
 
 Property | Type | Description
 -- | -- | --
-derivationResult | M_HKDF_Result | Read more [here](https://github.com/Mijick/AES-GCM-HKDF/wiki/AES-GCM-Encryption/_edit#aes-gsm-result)
+derivationResult | M_HKDF_Result | Read more [here](https://github.com/Mijick/AES-GCM-HKDF/wiki/AES-GCM-Encryption/#aes-gsm-result)
 encryptionResult | M_AES_Encryption_Result | Read more [here](https://github.com/Mijick/AES-GCM-HKDF/wiki/HKDF-Key-Derivation#4%EF%B8%8F%E2%83%A3-get-result)
 
 

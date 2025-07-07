@@ -5,8 +5,8 @@ HKDF (HMAC-based Extract-and-Expand Key Derivation Function) is used to derive s
 ## Available Methods
 | Method  | Use Case |
 | ------------- | ------------- |
-| deriveKey(privateKey: publicKey: configuration:)  | Derives a key from an existing shared secret. |
-| deriveKey(key: configuration:)  | Computes a shared secret first and then derives a key.  |
+| deriveKey(privateKey: publicKey: configuration:)  | Computes a shared secret first and then derives a key.  |
+| deriveKey(key: configuration:) |  Derives a key from an existing shared secret. |
 
 ## 1️⃣ Configure
 HKDF derivation requires several parameters to derive a key. <br>
